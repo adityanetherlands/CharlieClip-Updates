@@ -4,8 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>CharlieClip</title>
     <sparkle:bundleIdentifier>com.vibetribe.charlieclip</sparkle:bundleIdentifier>
+    <item>
+      <title>CharlieClip 1.0.15</title>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/adityanetherlands/CharlieClip-Updates/releases/download/v1.0.15/CharlieClip-1.0.15.dmg" length="20084108" type="application/octet-stream" sparkle:edSignature="rKFeuiPUw5WICZ3haZpReAtYw4Lp02jGeEhUftnxi/kAt5Qj16VtUY91J9qQYvndfZH0HLKA689pcAxWXP2cDg=="></enclosure>
+    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4zHIRm2otofnU06kzSQHZvV665iQX5tdhaLp8QNJ+JGWPDoFlA5B9Ilkutlo7NzXxMDkiog6VKusFe4XPYwqCw==
-length: 524
+edSignature: ItJvT8a1ouU2D2Tk0MLqMxU7nfu1phxgn+AoYYYI0RZ60NCZaMJOp/qHwC7Lws2tFJwkeFLaa22DDkNOO4N4CQ==
+length: 1076
 -->
