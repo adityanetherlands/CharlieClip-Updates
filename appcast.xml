@@ -9,10 +9,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <sparkle:version>33</sparkle:version>
       <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;
+&lt;style&gt;
+:root {color-scheme:light dark}
+body {margin:10px 12px; font:13px/1.48 -apple-system,system-ui,sans-serif; overflow-wrap:anywhere}
+header {padding:12px 15px; border-radius:14px; margin-bottom:12px;
+  background:linear-gradient(112deg,rgba(0,122,255,.12),rgba(99,84,255,.075),rgba(60,200,215,.12))}
+small {font-size:11px; font-weight:600; opacity:.72}
+h1 {font-size:17px; letter-spacing:-.25px; line-height:1.25; margin:2px 0 0}
+summary {width:fit-content; max-width:100%; box-sizing:border-box; cursor:pointer;
+  color:#0057bd; background:rgba(0,122,255,.11); font-weight:600; padding:5px 12px;
+  border-radius:16px; user-select:none}
+summary:hover {background:rgba(0,122,255,.19)}
+summary:focus-visible {outline:2px solid #0a84ff; outline-offset:2px}
+p {margin:10px 0 0}
+@media(prefers-color-scheme:dark) {summary {color:#8bc5ff; background:rgba(65,154,255,.18)}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;header&gt;&lt;small&gt;CharlieClip 1.0.15&lt;/small&gt;&lt;h1&gt;CharlieClip across displays&lt;/h1&gt;&lt;/header&gt;
+&lt;details&gt;&lt;summary&gt;What’s new in this release?&lt;/summary&gt;&lt;p&gt;Choose Primary display or All displays in Settings → Displays. Pick Notch or Pill and one of seven positions for each screen. Drag one desktop pet between screens or keep a pet on every display. Each pet handles its own files. Check Settings → Drop &amp;amp; Done for active jobs and results from a disconnected display.&lt;/p&gt;&lt;/details&gt;
+&lt;/body&gt;&lt;/html&gt;</description>
       <enclosure url="https://github.com/adityanetherlands/CharlieClip-Updates/releases/download/v1.0.15/CharlieClip-1.0.15.dmg" length="20084108" type="application/octet-stream" sparkle:edSignature="rKFeuiPUw5WICZ3haZpReAtYw4Lp02jGeEhUftnxi/kAt5Qj16VtUY91J9qQYvndfZH0HLKA689pcAxWXP2cDg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ItJvT8a1ouU2D2Tk0MLqMxU7nfu1phxgn+AoYYYI0RZ60NCZaMJOp/qHwC7Lws2tFJwkeFLaa22DDkNOO4N4CQ==
-length: 1076
+edSignature: f05iXGu4wOX8p/tMfj9dqtaDhd3OPrZoT+CjBxOVx2h4oWY1G0xmliwlsFFsSrnpLdZz+dhMtqAcRWDfQPomBA==
+length: 2698
 -->
