@@ -5,9 +5,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>CharlieClip</title>
     <sparkle:bundleIdentifier>com.vibetribe.charlieclip</sparkle:bundleIdentifier>
     <item>
-      <title>CharlieClip 1.0.17</title>
-      <sparkle:version>35</sparkle:version>
-      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+      <title>CharlieClip 1.0.18</title>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;
@@ -26,13 +26,13 @@ summary:focus-visible {outline:2px solid #0a84ff; outline-offset:2px}
 p {margin:10px 0 0}
 @media(prefers-color-scheme:dark) {summary {color:#8bc5ff; background:rgba(65,154,255,.18)}}
 &lt;/style&gt;&lt;/head&gt;&lt;body&gt;
-&lt;header&gt;&lt;small&gt;CharlieClip 1.0.17&lt;/small&gt;&lt;h1&gt;Eclipse and smoother drawers&lt;/h1&gt;&lt;p&gt;Developer ID signed test build. Not notarized by Apple.&lt;/p&gt;&lt;/header&gt;
-&lt;details&gt;&lt;summary&gt;What’s new in this release?&lt;/summary&gt;&lt;p&gt;Desktop Eclipse responds to clicks, dragging and file drops while keeping its gaze independent.&lt;/p&gt;&lt;p&gt;The notch and external pill grow from where they left off when you return mid-close.&lt;/p&gt;&lt;p&gt;Quick Access shows the selected shortcut and opens help from the entire row.&lt;/p&gt;&lt;/details&gt;
+&lt;header&gt;&lt;small&gt;CharlieClip 1.0.18&lt;/small&gt;&lt;h1&gt;Licence testing and notch dismissal&lt;/h1&gt;&lt;p&gt;Developer ID signed test build. Not notarized by Apple.&lt;/p&gt;&lt;/header&gt;
+&lt;details&gt;&lt;summary&gt;What’s new in this release?&lt;/summary&gt;&lt;p&gt;Open Settings → Licence to activate a Polar sandbox key, check your status or manage Macs. All features remain available without a key.&lt;/p&gt;&lt;p&gt;The notch and pill now close after your chosen delay when you leave the edge or an empty search field has focus.&lt;/p&gt;&lt;/details&gt;
 &lt;/body&gt;&lt;/html&gt;</description>
-      <enclosure url="https://github.com/adityanetherlands/CharlieClip-Updates/releases/download/v1.0.17/CharlieClip-1.0.17.dmg" length="20106023" type="application/octet-stream" sparkle:edSignature="+XhdpVZzowBKjuX7v2G0yITB72epfXQeOr7O2FMjIyPU0C6XDBrhYeEwzwS3NGAslFU8EXRc9RN/ezyzbTMlCQ=="></enclosure>
+      <enclosure url="https://github.com/adityanetherlands/CharlieClip-Updates/releases/download/v1.0.18/CharlieClip-1.0.18.dmg" length="20303702" type="application/octet-stream" sparkle:edSignature="CD1TwXJ60NiJMRatyJrK8KYINK4lWneOCCnPfHWO5m8yah0z8OT/JxEXUCaJ74efVrqNhbe28iwBEyBtXVWPBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: d9ej+1xQKSynfs8NS57cQpaNXtUIXtfBAkQmboiFTfVi2UYKUrNc/O3wPmEStcqHRTrGCaTe+Cyi4lCOtSYuDA==
-length: 2742
+edSignature: Aa9/IhKsgr2QHA1yOGBkWklMyOImDA3sfNUaeeDhPqb3jyWNbZeqPPBd/xZ+gj/nmTcXOupb6xLSfvAj7zbKCA==
+length: 2724
 -->
