@@ -5,9 +5,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>CharlieClip</title>
     <sparkle:bundleIdentifier>com.vibetribe.charlieclip</sparkle:bundleIdentifier>
     <item>
-      <title>CharlieClip 1.0.19</title>
-      <sparkle:version>37</sparkle:version>
-      <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
+      <title>CharlieClip 1.0.20</title>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>1.0.20</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;&lt;head&gt;&lt;meta charset="utf-8"&gt;
@@ -26,13 +26,13 @@ summary:focus-visible {outline:2px solid #0a84ff; outline-offset:2px}
 p {margin:10px 0 0}
 @media(prefers-color-scheme:dark) {summary {color:#8bc5ff; background:rgba(65,154,255,.18)}}
 &lt;/style&gt;&lt;/head&gt;&lt;body&gt;
-&lt;header&gt;&lt;small&gt;CharlieClip 1.0.19&lt;/small&gt;&lt;h1&gt;More reliable notch hover&lt;/h1&gt;&lt;p&gt;Developer ID signed test build. Not notarized by Apple.&lt;/p&gt;&lt;/header&gt;
-&lt;details&gt;&lt;summary&gt;What’s new in this release?&lt;/summary&gt;&lt;p&gt;The notch opens on the first hover after switching desktops or windows, even at the very top of the screen.&lt;/p&gt;&lt;p&gt;Move back during a close and the drawer glides open from its current position. Press Escape and it stays closed until you leave the badge and return.&lt;/p&gt;&lt;/details&gt;
+&lt;header&gt;&lt;small&gt;CharlieClip 1.0.20&lt;/small&gt;&lt;h1&gt;Activation required and a new Convert Files icon&lt;/h1&gt;&lt;p&gt;Polar sandbox activation required. Developer ID signed test build. Not notarized by Apple.&lt;/p&gt;&lt;/header&gt;
+&lt;details&gt;&lt;summary&gt;What’s new in this release?&lt;/summary&gt;&lt;p&gt;This test release requires a Polar sandbox key. If you have already activated this Mac, CharlieClip checks your saved activation automatically.&lt;/p&gt;&lt;p&gt;Deactivate this Mac stops clipboard and screenshot capture immediately. Activate again to resume. Anything copied while locked stays out of history.&lt;/p&gt;&lt;p&gt;Universal Clipboard now uses a paired iPad and iPhone icon. Transferred clips show Universal because macOS doesn’t name the sending device.&lt;/p&gt;&lt;p&gt;Look for the document with a gear on the right of the notch to convert or ZIP files.&lt;/p&gt;&lt;/details&gt;
 &lt;/body&gt;&lt;/html&gt;</description>
-      <enclosure url="https://github.com/adityanetherlands/CharlieClip-Updates/releases/download/v1.0.19/CharlieClip-1.0.19.dmg" length="20306886" type="application/octet-stream" sparkle:edSignature="+CHlsQjvM+XsLaRYU0e6XxSzSJh4W9Kh9DFFwTSbYq1vxtM0FbGsTypm8KPXO8sqoXuKhCBw1j8SVu709BZXCQ=="></enclosure>
+      <enclosure url="https://github.com/adityanetherlands/CharlieClip-Updates/releases/download/v1.0.20/CharlieClip-1.0.20.dmg" length="20363005" type="application/octet-stream" sparkle:edSignature="Cb/0smhYmHGMHEWt59NF3WVFMAYSr8W6tt3QYdWYDKElZ5dDouK2OMAcI07tedPEdSpCJddGKhdyvnQUCYe/Bg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qy3xpqzKKAoPZFQe1+W5fXcaqJIBemOaxd/c7quMPq1EW69I6l+QFKdKb4NS5cumAztz2zKAlPA6nISDYljNDw==
-length: 2721
+edSignature: ub2XNpeLjJBPl7tPpFzF606wIs7e2LfFnE5UbtzEODKixXVyK+d843uJ0m2H922QE+XL+iQQbC0NhRjJGr6kCA==
+length: 3077
 -->
